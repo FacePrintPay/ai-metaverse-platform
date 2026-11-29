@@ -2,3 +2,4 @@
 *.log
 backup/
 __pycache__/
+venv/
