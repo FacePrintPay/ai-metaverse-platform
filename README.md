@@ -1,8 +1,10 @@
-# planetary_agents
+# ai-metaverse-platform
 
-Automated workspace unit module.
-
-## Overview
-This module contains configuration, backend logic, and frontend components.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md
+- ai_metaverse_complete.py
+- app.py
+- config.json
+- data/api_documentation.json
+- data/api_metadata.json
+- data/deployment_summary.json
+- data/validation_results.json
+- dispatch/payload.json
