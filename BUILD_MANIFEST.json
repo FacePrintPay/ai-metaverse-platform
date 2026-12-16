@@ -1,0 +1,11 @@
+{
+  "node": "ai-metaverse-platform",
+  "repo": "FacePrintPay/ai-metaverse-platform",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/ai-metaverse-platform_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 14,
+  "ts": "2026-12-16T12:58:17Z"
+}
