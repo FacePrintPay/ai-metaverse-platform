@@ -3,3 +3,6 @@
 backup/
 __pycache__/
 venv/
+.vercel
+node_modules/
+*.bak
