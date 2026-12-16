@@ -1,291 +1,80 @@
-<div id='c25-bar' style='background:#090d16;border-bottom:1px solid #1e293b;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:13px'><strong>C25 // ai-metaverse-platform (LAYER_2_DOMAIN_ENGINES)</strong><span><a href='https://github.io?node=ai-metaverse-platform&repo=FacePrintPay/ai-metaverse-platform' target='_blank' style='background:#7c3aed;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>Obsidian WebView &nearr;</a> <a href='https://github.io?node=ai-metaverse-platform&repo=FacePrintPay/ai-metaverse-platform' target='_blank' style='background:#0d9488;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>System Graph &nearr;</a> <a href='index.html'>Home</a> | <a href='canvas.html'>Canvas</a> | <a href='sponsorship.html'>Sponsor</a></span></div>
-<!DOCTYPE html><html><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaTHos Virtual Platform Documentation</title>
-    <!-- Tailwind CSS with production optimization -->
-    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2316a34a'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head><body class="bg-gray-50">
-<main class="max-w-4xl mx-auto p-6">
-<div class="flex justify-between items-center border-b border-white/15 pb-4 mb-6">
-<h1 class="text-2xl font-bold">ai-metaverse-platform</h1>
-<button onclick="m.style.display='flex';q.focus()" class="px-3 py-1.5 rounded bg-white/10 border border-white/20 text-xs">AI Prompt</button>
-</div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">ai_metaverse_complete.py</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env python3
-import os, json, time
-from datetime import datetime
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>ai-metaverse-platform | Constellation-25 &amp; AiMetaverse</title>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta http-equiv="refresh" content="0; url=https://docs.github.com/pages" />
+    <link rel="icon" type="image/x-icon" href="https://github.io/favicon.ico" />
+    <link type="text/css" href="https://github.io/css/pages.css" media="all" rel="stylesheet">
 
-BASE = os.path.expanduser(&quot;~/planetary_agents&quot;)
-DATA = os.path.join(BASE, &quot;data&quot;)
-LOGS = os.path.join(BASE, &quot;logs&quot;)
-DISPATCH = os.path.join(BASE, &quot;dispatch&quot;)
-VAULT = os.path.expanduser(&quot;~/storage/shared/Obsidian/SovereignVault&quot;)
-for d in (DATA, LOGS, DISPATCH):
-    os.makedirs(d, exist_ok=True)
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
 
-ASSISTANTS = {
-    &quot;Earth&quot;:   {&quot;task&quot;: &quot;Generate foundational code structures&quot;, &quot;priority&quot;: &quot;high&quot;},
-    &quot;Mars&quot;:    {&quot;task&quot;: &quot;Data analysis and visualization&quot;, &quot;priority&quot;: &quot;high&quot;},
-    &quot;Venus&quot;:   {&quot;task&quot;: &quot;Natural language processing&quot;, &quot;priority&quot;: &quot;medium&quot;},
-    &quot;Jupiter&quot;: {&quot;task&quot;: &quot;API integration and management&quot;, &quot;priority&quot;: &quot;high&quot;},
-    &quot;Saturn&quot;:  {&quot;task&quot;: &quot;Computer vision and image generation&quot;, &quot;priority&quot;: &quot;medium&quot;},
-    &quot;Neptune&quot;: {&quot;task&quot;: &quot;Documentation generation&quot;, &quot;priority&quot;: &quot;medium&quot;},
-    &quot;Mercury&quot;: {&quot;task&quot;: &quot;Testing and validation&quot;, &quot;priority&quot;: &quot;high&quot;},
-    &quot;Uranus&quot;:  {&quot;task&quot;: &quot;Blockchain and Web3 integration&quot;, &quot;priority&quot;: &quot;low&quot;},
-}
-APIS = [
-    {&quot;name&quot;: &quot;Craiyon&quot;, &quot;url&quot;: &quot;https://www.craiyon.com&quot;},
-    {&quot;name&quot;: &quot;Wordtune&quot;, &quot;url&quot;: &quot;https://www.wordtune.com&quot;},
-    {&quot;name&quot;: &quot;Magic Studio&quot;, &quot;url&quot;: &quot;https://magicstudio.com&quot;},
-    {&quot;name&quot;: &quot;AI Metaverse&quot;, &quot;url&quot;: &quot;http://www.aimetaverse.cloud&quot;},
-]
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="GitHub Pages" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<meta property="og:description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<link rel="canonical" href="https://pages.github.com/" />
+<meta property="og:url" content="https://pages.github.com/" />
+<meta property="og:site_name" content="GitHub Pages" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="GitHub Pages" />
+<meta name="twitter:site" content="@github" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","description":"Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live.","headline":"GitHub Pages","name":"GitHub Pages","url":"https://pages.github.com/"}</script>
+<!-- End Jekyll SEO tag -->
 
-LOGFILE = os.path.join(LOGS, &quot;deploy_%s.log&quot; % datetime.now().strftime(&quot;%Y%m%d&quot;))
+  
+  
+  <style>
+    .c25-topbar { position:sticky; top:0; z-index:999; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; padding:12px 20px; background:rgba(7,10,20,0.9); backdrop-filter:blur(12px); border-bottom:1px solid rgba(148,163,184,0.18); }
+    .c25-topbar a { color:#e2e8f0; text-decoration:none; font-size:0.85rem; font-weight:600; padding:6px 12px; border-radius:8px; border:1px solid rgba(148,163,184,0.22); }
+    .c25-topbar a.btn-obs { background:#7c3aed; border-color:#7c3aed; color:#fff; }
+    .c25-topbar a.btn-grp { background:#0d9488; border-color:#0d9488; color:#fff; }
+    .c25-wrap { max-width:1080px; margin:0 auto; padding:2.2rem 1.25rem; }
+    .c25-box { background:rgba(15,23,42,0.82); border:1px solid rgba(148,163,184,0.18); border-radius:16px; padding:1.6rem; margin-bottom:1.25rem; }
+    .c25-badge { display:inline-block; padding:4px 12px; border-radius:999px; border:1px solid #38bdf8; color:#38bdf8; font-size:0.78rem; font-weight:600; margin-bottom:0.75rem; }
+    .c25-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1.1rem; }
+  </style>
+</head>
+<body>
+  <header class="c25-topbar">
+    <div><strong>CONSTELLATION-25</strong> <span style="color:#38bdf8;">// ai-metaverse-platform</span></div>
+    <nav style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="https://github.io" target="_blank">AiMetaverse Live</a>
+      <a class="btn-obs" href="https://github.ioai-metaverse-platform&repo=FacePrintPay/ai-metaverse-platform" target="_blank">Obsidian WebView &nearr;</a>
+      <a class="btn-grp" href="https://github.ioai-metaverse-platform&repo=FacePrintPay/ai-metaverse-platform" target="_blank">System Graph &nearr;</a>
+      <a href="canvas.html">AIOS Canvas</a>
+      <a href="sponsorship.html">Sponsorship</a>
+    </nav>
+  </header>
 
-def log(msg):
-    line = &quot;[%s] %s&quot; % (datetime.now().strftime(&quot;%H:%M:%S&quot;), msg)
-    print(line)
-    with open(LOGFILE, &quot;a&quot;) as f:
-        f.write(line + &quot;\n&quot;)
+  <main class="c25-wrap">
+    <section class="c25-box">
+      <div class="c25-badge">LAYER_2_DOMAIN_ENGINES &bull; Apache-2.0</div>
+      
+      <h1 style="margin:0.25rem 0 0.6rem;font-size:2rem;">ai-metaverse-platform</h1>
+      <p style="opacity:0.88;font-size:1.05rem;line-height:1.6;">Backend compute, FastAPI microservice & sovereign engine.</p>
+      <p style="font-size:0.9rem;opacity:0.8;"><strong>Repository:</strong> <code>FacePrintPay/ai-metaverse-platform</code> &bull; <strong>Stack:</strong> <code>Python (2) • HTML (2) • CSS (1)</code></p>
+    </section>
 
-def save(name, obj):
-    path = os.path.join(DATA, name)
-    with open(path, &quot;w&quot;) as f:
-        json.dump(obj, f, indent=2)
-    return path
-
-def main():
-    log(&quot;=== AI Metaverse deploy start ===&quot;)
-    now = datetime.now().isoformat()
-
-    meta = [dict(a, discovered_at=now, status=&quot;active&quot;) for a in APIS]
-    save(&quot;api_metadata.json&quot;, meta)
-    log(&quot;API metadata saved (%d entries)&quot; % len(meta))
-
-    deployed = {}
-    for name, info in ASSISTANTS.items():
-        deployed[name] = dict(info, status=&quot;deployed&quot;, deployed_at=now, location=&quot;termux-local&quot;)
-        log(&quot;[ok] %s: %s&quot; % (name, info[&quot;task&quot;]))
-    save(&quot;deployment_summary.json&quot;, deployed)
-
-    docs = {&quot;title&quot;: &quot;AI Metaverse Docs&quot;, &quot;generated_at&quot;: now,
-            &quot;apis&quot;: meta, &quot;assistants&quot;: list(ASSISTANTS)}
-    save(&quot;api_documentation.json&quot;, docs)
-
-    results = [{&quot;name&quot;: a[&quot;name&quot;], &quot;valid&quot;: a[&quot;url&quot;].startswith(&quot;http&quot;)} for a in meta]
-    save(&quot;validation_results.json&quot;, results)
-    log(&quot;Validation: %d/%d valid&quot; % (sum(r[&quot;valid&quot;] for r in results), len(results)))
-
-    count = sum(len(files) for _, _, files in os.walk(BASE))
-    payload = {&quot;agent&quot;: &quot;MarsReconAgent&quot;, &quot;timestamp&quot;: now,
-               &quot;filecount&quot;: count, &quot;device&quot;: &quot;termux-android&quot;}
-    ppath = os.path.join(DISPATCH, &quot;payload.json&quot;)
-    with open(ppath, &quot;w&quot;) as f:
-        json.dump(payload, f, indent=2)
-
-    if os.path.isdir(VAULT):
-        vpath = os.path.join(VAULT, &quot;dispatch_%d.json&quot; % int(time.time()))
-        with open(vpath, &quot;w&quot;) as f:
-            json.dump(payload, f, indent=2)
-        log(&quot;Archived to vault: %s&quot; % vpath)
-    else:
-        log(&quot;Vault folder not found, skipped: %s&quot; % VAULT)
-
-    log(&quot;=== Done: %d assistants, %d APIs ===&quot; % (len(deployed), len(meta)))
-
-if __name__ == &quot;__main__&quot;:
-    main()
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">app.py</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env python3
-&quot;&quot;&quot;
-planetary_agents Module Logic
-&quot;&quot;&quot;
-
-def main():
-    print(&quot;Initializing planetary_agents module...&quot;)
-
-if __name__ == &#x27;__main__&#x27;:
-    main()
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=app.py
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">config.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;name&quot;: &quot;planetary_agents&quot;,
-  &quot;version&quot;: &quot;1.0.0&quot;,
-  &quot;status&quot;: &quot;active&quot;,
-  &quot;type&quot;: &quot;unit_module&quot;
-}
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=config.json
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">data/api_documentation.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;title&quot;: &quot;AI Metaverse Docs&quot;,
-  &quot;generated_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-  &quot;apis&quot;: [
-    {
-      &quot;name&quot;: &quot;Craiyon&quot;,
-      &quot;url&quot;: &quot;https://www.craiyon.com&quot;,
-      &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-      &quot;status&quot;: &quot;active&quot;
-    },
-    {
-      &quot;name&quot;: &quot;Wordtune&quot;,
-      &quot;url&quot;: &quot;https://www.wordtune.com&quot;,
-      &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-      &quot;status&quot;: &quot;active&quot;
-    },
-    {
-      &quot;name&quot;: &quot;Magic Studio&quot;,
-      &quot;url&quot;: &quot;https://magicstudio.com&quot;,
-      &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-      &quot;status&quot;: &quot;active&quot;
-    },
-    {
-      &quot;name&quot;: &quot;AI Metaverse&quot;,
-      &quot;url&quot;: &quot;http://www.aimetaverse.cloud&quot;,
-      &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-      &quot;status&quot;: &quot;active&quot;
-    }
-  ],
-  &quot;assistants&quot;: [
-    &quot;Earth&quot;,
-    &quot;Mars&quot;,
-    &quot;Venus&quot;,
-    &quot;Jupiter&quot;,
-    &quot;Saturn&quot;,
-    &quot;Neptune&quot;,
-    &quot;Mercury&quot;,
-    &quot;Uranus&quot;
-  ]
-}</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">data/api_metadata.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">[
-  {
-    &quot;name&quot;: &quot;Craiyon&quot;,
-    &quot;url&quot;: &quot;https://www.craiyon.com&quot;,
-    &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;status&quot;: &quot;active&quot;
-  },
-  {
-    &quot;name&quot;: &quot;Wordtune&quot;,
-    &quot;url&quot;: &quot;https://www.wordtune.com&quot;,
-    &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;status&quot;: &quot;active&quot;
-  },
-  {
-    &quot;name&quot;: &quot;Magic Studio&quot;,
-    &quot;url&quot;: &quot;https://magicstudio.com&quot;,
-    &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;status&quot;: &quot;active&quot;
-  },
-  {
-    &quot;name&quot;: &quot;AI Metaverse&quot;,
-    &quot;url&quot;: &quot;http://www.aimetaverse.cloud&quot;,
-    &quot;discovered_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;status&quot;: &quot;active&quot;
-  }
-]</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">data/deployment_summary.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;Earth&quot;: {
-    &quot;task&quot;: &quot;Generate foundational code structures&quot;,
-    &quot;priority&quot;: &quot;high&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  },
-  &quot;Mars&quot;: {
-    &quot;task&quot;: &quot;Data analysis and visualization&quot;,
-    &quot;priority&quot;: &quot;high&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  },
-  &quot;Venus&quot;: {
-    &quot;task&quot;: &quot;Natural language processing&quot;,
-    &quot;priority&quot;: &quot;medium&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  },
-  &quot;Jupiter&quot;: {
-    &quot;task&quot;: &quot;API integration and management&quot;,
-    &quot;priority&quot;: &quot;high&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  },
-  &quot;Saturn&quot;: {
-    &quot;task&quot;: &quot;Computer vision and image generation&quot;,
-    &quot;priority&quot;: &quot;medium&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  },
-  &quot;Neptune&quot;: {
-    &quot;task&quot;: &quot;Documentation generation&quot;,
-    &quot;priority&quot;: &quot;medium&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  },
-  &quot;Mercury&quot;: {
-    &quot;task&quot;: &quot;Testing and validation&quot;,
-    &quot;priority&quot;: &quot;high&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  },
-  &quot;Uranus&quot;: {
-    &quot;task&quot;: &quot;Blockchain and Web3 integration&quot;,
-    &quot;priority&quot;: &quot;low&quot;,
-    &quot;status&quot;: &quot;deployed&quot;,
-    &quot;deployed_at&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-    &quot;location&quot;: &quot;termux-local&quot;
-  }
-}</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">data/validation_results.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">[
-  {
-    &quot;name&quot;: &quot;Craiyon&quot;,
-    &quot;valid&quot;: true
-  },
-  {
-    &quot;name&quot;: &quot;Wordtune&quot;,
-    &quot;valid&quot;: true
-  },
-  {
-    &quot;name&quot;: &quot;Magic Studio&quot;,
-    &quot;valid&quot;: true
-  },
-  {
-    &quot;name&quot;: &quot;AI Metaverse&quot;,
-    &quot;valid&quot;: true
-  }
-]</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">dispatch/payload.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;agent&quot;: &quot;MarsReconAgent&quot;,
-  &quot;timestamp&quot;: &quot;2026-11-25T07:55:23.912045&quot;,
-  &quot;filecount&quot;: 982,
-  &quot;device&quot;: &quot;termux-android&quot;
-}</pre></div></main>
-<div id="m" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-<div class="w-full max-w-xl rounded-xl border border-white/20 bg-slate-950 p-4 flex flex-col gap-3 max-h-[80vh]">
-<div class="flex justify-between items-center border-b border-white/10 pb-2">
-<span class="font-bold text-sm">ai-metaverse-platform // AI Prompt</span>
-<button onclick="m.style.display='none'" class="text-xs px-2 py-1 border border-white/20 rounded">X</button>
-</div>
-<div id="log" class="overflow-y-auto text-xs space-y-2 min-h-[150px] opacity-90"><div>Prompt ready. Search codebase or ask about functions:</div></div>
-<div class="flex gap-2">
-<input id="q" autofocus onkeydown="if(event.key==='Enter')ask()" placeholder="Ask ai-metaverse-platform..." class="flex-1 bg-black border border-white/20 rounded px-3 py-2 text-sm">
-<button onclick="ask()" class="bg-white text-black font-bold px-4 py-2 rounded text-sm">Send</button>
-</div></div></div>
-<script id="db" type="application/json">[{"path": "ai_metaverse_complete.py", "content": "#!/usr/bin/env python3\nimport os, json, time\nfrom datetime import datetime\n\nBASE = os.path.expanduser(\"~/planetary_agents\")\nDATA = os.path.join(BASE, \"data\")\nLOGS = os.path.join(BASE, \"logs\")\nDISPATCH = os.path.join(BASE, \"dispatch\")\nVAULT = os.path.expanduser(\"~/storage/shared/Obsidian/SovereignVault\")\nfor d in (DATA, LOGS, DISPATCH):\n    os.makedirs(d, exist_ok=True)\n\nASSISTANTS = {\n    \"Earth\":   {\"task\": \"Generate foundational code structures\", \"priority\": \"high\"},\n    \"Mars\":    {\"task\": \"Data analysis and visualization\", \"priority\": \"high\"},\n    \"Venus\":   {\"task\": \"Natural language processing\", \"priority\": \"medium\"},\n    \"Jupiter\": {\"task\": \"API integration and management\", \"priority\": \"high\"},\n    \"Saturn\":  {\"task\": \"Computer vision and image generation\", \"priority\": \"medium\"},\n    \"Neptune\": {\"task\": \"Documentation generation\", \"priority\": \"medium\"},\n    \"Mercury\": {\"task\": \"Testing and validation\", \"priority\": \"high\"},\n    \"Uranus\":  {\"task\": \"Blockchain and Web3 integration\", \"priority\": \"low\"},\n}\nAPIS = [\n    {\"name\": \"Craiyon\", \"url\": \"https://www.craiyon.com\"},\n    {\"name\": \"Wordtune\", \"url\": \"https://www.wordtune.com\"},\n    {\"name\": \"Magic Studio\", \"url\": \"https://magicstudio.com\"},\n    {\"name\": \"AI Metaverse\", \"url\": \"http://www.aimetaverse.cloud\"},\n]\n\nLOGFILE = os.path.join(LOGS, \"deploy_%s.log\" % datetime.now().strftime(\"%Y%m%d\"))\n\ndef log(msg):\n    line = \"[%s] %s\" % (datetime.now().strftime(\"%H:%M:%S\"), msg)\n    print(line)\n    with open(LOGFILE, \"a\") as f:\n        f.write(line + \"\\n\")\n\ndef save(name, obj):\n    path = os.path.join(DATA, name)\n    with open(path, \"w\") as f:\n        json.dump(obj, f, indent=2)\n    return path\n\ndef main():\n    log(\"=== AI Metaverse deploy start ===\")\n    now = datetime.now().isoformat()\n\n    meta = [dict(a, discovered_at=now, status=\"active\") for a in APIS]\n    save(\"api_metadata.json\", meta)\n    log(\"API metadata saved (%d entries)\" % len(meta))\n\n    deployed = {}\n    for name, info in ASSISTANTS.items():\n        deployed[name] = dict(info, status=\"deployed\", deployed_at=now, location=\"termux-local\")\n        log(\"[ok] %s: %s\" % (name, info[\"task\"]))\n    save(\"deployment_summary.json\", deployed)\n\n    docs = {\"title\": \"AI Metaverse Docs\", \"generated_at\": now,\n            \"apis\": meta, \"assistants\": list(ASSISTANTS)}\n    save(\"api_documentation.json\", docs)\n\n    results = [{\"name\": a[\"name\"], \"valid\": a[\"url\"].startswith(\"http\")} for a in meta]\n    save(\"validation_results.json\", results)\n    log(\"Validation: %d/%d valid\" % (sum(r[\"valid\"] for r in results), len(results)))\n\n    count = sum(len(files) for _, _, files in os.walk(BASE))\n    payload = {\"agent\": \"MarsReconAgent\", \"timestamp\": now,\n               \"filecount\": count, \"device\": \"termux-android\"}\n    ppath = os.path.join(DISPATCH, \"payload.json\")\n    with open(ppath, \"w\") as f:\n        json.dump(payload, f, indent=2)\n\n    if os.path.isdir(VAULT):\n        vpath = os.path.join(VAULT, \"dispatch_%d.json\" % int(time.time()))\n        with open(vpath, \"w\") as f:\n            json.dump(payload, f, indent=2)\n        log(\"Archived to vault: %s\" % vpath)\n    else:\n        log(\"Vault folder not found, skipped: %s\" % VAULT)\n\n    log(\"=== Done: %d assistants, %d APIs ===\" % (len(deployed), len(meta)))\n\nif __name__ == \"__main__\":\n    main()\n"}, {"path": "app.py", "content": "#!/usr/bin/env python3\n\"\"\"\nplanetary_agents Module Logic\n\"\"\"\n\ndef main():\n    print(\"Initializing planetary_agents module...\")\n\nif __name__ == '__main__':\n    main()\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=app.py\n"}, {"path": "config.json", "content": "{\n  \"name\": \"planetary_agents\",\n  \"version\": \"1.0.0\",\n  \"status\": \"active\",\n  \"type\": \"unit_module\"\n}\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=config.json\n"}, {"path": "data/api_documentation.json", "content": "{\n  \"title\": \"AI Metaverse Docs\",\n  \"generated_at\": \"2026-11-25T07:55:23.912045\",\n  \"apis\": [\n    {\n      \"name\": \"Craiyon\",\n      \"url\": \"https://www.craiyon.com\",\n      \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n      \"status\": \"active\"\n    },\n    {\n      \"name\": \"Wordtune\",\n      \"url\": \"https://www.wordtune.com\",\n      \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n      \"status\": \"active\"\n    },\n    {\n      \"name\": \"Magic Studio\",\n      \"url\": \"https://magicstudio.com\",\n      \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n      \"status\": \"active\"\n    },\n    {\n      \"name\": \"AI Metaverse\",\n      \"url\": \"http://www.aimetaverse.cloud\",\n      \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n      \"status\": \"active\"\n    }\n  ],\n  \"assistants\": [\n    \"Earth\",\n    \"Mars\",\n    \"Venus\",\n    \"Jupiter\",\n    \"Saturn\",\n    \"Neptune\",\n    \"Mercury\",\n    \"Uranus\"\n  ]\n}"}, {"path": "data/api_metadata.json", "content": "[\n  {\n    \"name\": \"Craiyon\",\n    \"url\": \"https://www.craiyon.com\",\n    \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n    \"status\": \"active\"\n  },\n  {\n    \"name\": \"Wordtune\",\n    \"url\": \"https://www.wordtune.com\",\n    \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n    \"status\": \"active\"\n  },\n  {\n    \"name\": \"Magic Studio\",\n    \"url\": \"https://magicstudio.com\",\n    \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n    \"status\": \"active\"\n  },\n  {\n    \"name\": \"AI Metaverse\",\n    \"url\": \"http://www.aimetaverse.cloud\",\n    \"discovered_at\": \"2026-11-25T07:55:23.912045\",\n    \"status\": \"active\"\n  }\n]"}, {"path": "data/deployment_summary.json", "content": "{\n  \"Earth\": {\n    \"task\": \"Generate foundational code structures\",\n    \"priority\": \"high\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  },\n  \"Mars\": {\n    \"task\": \"Data analysis and visualization\",\n    \"priority\": \"high\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  },\n  \"Venus\": {\n    \"task\": \"Natural language processing\",\n    \"priority\": \"medium\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  },\n  \"Jupiter\": {\n    \"task\": \"API integration and management\",\n    \"priority\": \"high\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  },\n  \"Saturn\": {\n    \"task\": \"Computer vision and image generation\",\n    \"priority\": \"medium\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  },\n  \"Neptune\": {\n    \"task\": \"Documentation generation\",\n    \"priority\": \"medium\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  },\n  \"Mercury\": {\n    \"task\": \"Testing and validation\",\n    \"priority\": \"high\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  },\n  \"Uranus\": {\n    \"task\": \"Blockchain and Web3 integration\",\n    \"priority\": \"low\",\n    \"status\": \"deployed\",\n    \"deployed_at\": \"2026-11-25T07:55:23.912045\",\n    \"location\": \"termux-local\"\n  }\n}"}, {"path": "data/validation_results.json", "content": "[\n  {\n    \"name\": \"Craiyon\",\n    \"valid\": true\n  },\n  {\n    \"name\": \"Wordtune\",\n    \"valid\": true\n  },\n  {\n    \"name\": \"Magic Studio\",\n    \"valid\": true\n  },\n  {\n    \"name\": \"AI Metaverse\",\n    \"valid\": true\n  }\n]"}, {"path": "dispatch/payload.json", "content": "{\n  \"agent\": \"MarsReconAgent\",\n  \"timestamp\": \"2026-11-25T07:55:23.912045\",\n  \"filecount\": 982,\n  \"device\": \"termux-android\"\n}"}]</script>
-<script>
-const DB=JSON.parse(db.textContent);q.focus();
-function ask(){const v=q.value.trim();if(!v)return;q.value='';log.innerHTML+=`<div class="p-2 bg-white/10 rounded"><b>You:</b> ${v}</div>`;const h=DB.filter(f=>f.path.toLowerCase().includes(v.toLowerCase())||f.content.toLowerCase().includes(v.toLowerCase()));log.innerHTML+=`<div class="p-2 bg-white/5 rounded whitespace-pre-wrap">${h.length?h.slice(0,2).map(x=>x.path+':\n'+x.content.slice(0,400)).join('\n\n'):'Files: '+DB.map(x=>x.path).join(', ')}</div>`;log.scrollTop=log.scrollHeight;}
-</script></body></html>
+    <div class="c25-cols">
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Node Purpose &amp; End-User Context</h2>
+        <p style="opacity:0.85;font-size:0.93rem;line-height:1.55;">Provides verified web portal, API endpoints, and AIOS mesh integration for ai-metaverse-platform.</p>
+      </section>
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Chained Runtime &amp; Manifests</h2>
+        <p style="font-size:0.88rem;line-height:1.65;">
+          <strong>Entrypoint Chain:</strong> <code>./entrypoint_chain.sh</code><br/>
+          <strong>Control Plane:</strong> <code>.aios/manifest.json</code> &bull; <code>BUILD_MANIFEST.json</code><br/>
+          <strong>Notebook:</strong> <code>notebooks/ai-metaverse-platform_aios.ipynb</code>
+        </p>
+      </section>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
