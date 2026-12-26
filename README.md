@@ -1,16 +1,13 @@
 # ai-metaverse-platform
 
-**Sovereign AIOS Node** • `FacePrintPay/ai-metaverse-platform` • License: `Apache-2.0`
+ai-metaverse-platform — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 31 tracked modules with RPA + NLP build automation.
 
-## Sovereign AIOS Vertical Integration
-- **Layer:** `LAYER_2_DOMAIN_ENGINES` — Backend compute, FastAPI microservice & sovereign engine.
-- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=ai-metaverse-platform&repo=FacePrintPay/ai-metaverse-platform)
-- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=ai-metaverse-platform&repo=FacePrintPay/ai-metaverse-platform)
-- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
-- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/ai-metaverse-platform_aios.ipynb` | `Dockerfile` | `vercel.json`
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-## Verified Codebase Stack (14 Files)
-`{"Python": 2, "HTML": 2, "CSS": 1}`
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
